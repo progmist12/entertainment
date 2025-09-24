@@ -1,0 +1,60 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Movies | Entertainment Hub{% endblock %}
+
+{% block content %}
+    <h1 class="mb-4 text-center">Movies</h1>
+    <p class="text-center">Here you can manage all movies in the platform.</p>
+
+    <div class="row g-4 mt-3">
+        <!-- Interstellar -->
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="{{ asset('image/interstellar.jpg') }}" class="card-img-top" alt="Interstellar">
+                <div class="card-body">
+                    <h5 class="card-title">Interstellar</h5>
+                    <p class="card-text">Sci-Fi, Adventure</p>
+                    <a href="#" class="btn btn-primary btn-sm">Manage</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- The Batman -->
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="{{ asset('image/batman.jpg') }}" class="card-img-top" alt="The Batman">
+                <div class="card-body">
+                    <h5 class="card-title">The Batman</h5>
+                    <p class="card-text">Action, Crime</p>
+                    <a href="#" class="btn btn-primary btn-sm">Manage</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Avatar 2 -->
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="{{ asset('image/avatar.jpg') }}" class="card-img-top" alt="Avatar 2">
+                <div class="card-body">
+                    <h5 class="card-title">Avatar 2</h5>
+                    <p class="card-text">Fantasy, Adventure</p>
+                    <a href="#" class="btn btn-primary btn-sm">Manage</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Inception -->
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="{{ asset('image/inception.jpg') }}" class="card-img-top" alt="Inception">
+                <div class="card-body">
+                    <h5 class="card-title">Inception</h5>
+                    <p class="card-text">Sci-Fi, Thriller</p>
+                    <a href="#" class="btn btn-primary btn-sm">Manage</a>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+
+

@@ -1,0 +1,56 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Dashboard | Entertainment Hub
+{% endblock %}
+
+{% block content %}
+	<h1 class="mb-4 text-center">Dashboard Overview</h1>
+
+	<!-- Quick Stats -->
+	<div class="row g-4">
+		<div class="col-md-4">
+			<div class="card text-center p-3">
+				<h3>250+</h3>
+				<p>Movies Uploaded</p>
+			</div>
+		</div>
+		<div class="col-md-4">
+			<div class="card text-center p-3">
+				<h3>80+</h3>
+				<p>Series Available</p>
+			</div>
+		</div>
+		<div class="col-md-4">
+			<div class="card text-center p-3">
+				<h3>5,000+</h3>
+				<p>Active Users</p>
+			</div>
+		</div>
+	</div>
+
+	<!-- Detailed Statistics -->
+	<h2 class="mt-5">Platform Statistics</h2>
+	<div class="row g-4 mt-2">
+		<div class="col-md-3">
+			<div class="card text-center p-3">
+				<h3>$120K</h3>
+				<p>Total Revenue</p>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card text-center p-3">
+				<h3>1,200</h3>
+				<p>New Users This Month</p>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card text-center p-3">
+				<h3>3,400</h3>
+				<p>Active Subscriptions</p>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card text-center p-3">
+				<h3>89%</h3>
+				<p>Server Uptime</p>
+			{% endblock %}
